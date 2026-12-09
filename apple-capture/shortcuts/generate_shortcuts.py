@@ -22,6 +22,10 @@ Secrets: no token value ever appears here. Each shortcut carries a placeholder
 Text action ("PASTE_…_HERE") that Mike fills once on-device after import.
 
 Run:  python3 generate_shortcuts.py  (writes the three plists next to itself)
+
+Token-string shape: every WFTextTokenString serializes Value as a dict
+(attachmentsByRange + string), never a raw string — WorkflowKit requires the
+dict form when signing/importing (see literal() and token_string()).
 """
 
 from __future__ import annotations
@@ -48,8 +52,16 @@ def _uid() -> str:
 
 
 def literal(text: str) -> dict:
-    """A WFTextTokenString with no attachments."""
-    return {"Value": text, "WFSerializationType": "WFTextTokenString"}
+    """A WFTextTokenString with no attachments.
+
+    Value must be a dict ({"attachmentsByRange": {}, "string": text}) —
+    WorkflowKit rejects a raw-string Value (NSInvalidArgumentException in
+    WFVariableString at sign/import time); this is the shape real exports use.
+    """
+    return {
+        "Value": {"attachmentsByRange": {}, "string": text},
+        "WFSerializationType": "WFTextTokenString",
+    }
 
 
 def token_string(output_uuid: str, output_name: str, prefix: str = "", suffix: str = "") -> dict:

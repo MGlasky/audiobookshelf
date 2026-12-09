@@ -51,16 +51,19 @@ if one is added later, swap its URL the same way.
 
 ## Signing (produces the iCloud share links)
 
-On any Mac signed into an Apple ID (in the repo checkout):
+`shortcuts sign` rejects inputs whose extension is `.plist` ("The file
+couldn't be opened because it isn't in the correct format") — the definition
+must first be copied to a binary plist named `*.shortcut`. On any Mac signed
+into an Apple ID (in the repo checkout):
 
 ```bash
 cd apple-capture/shortcuts
-shortcuts sign --mode=people-who-know-me \
-  -i capture-thought.plist -o capture-thought.shortcut
-shortcuts sign --mode=people-who-know-me \
-  -i voice-memo-to-brain.plist -o voice-memo-to-brain.shortcut
-shortcuts sign --mode=people-who-know-me \
-  -i ask-blobert.plist -o ask-blobert.shortcut
+for name in capture-thought voice-memo-to-brain ask-blobert; do
+  # sign requires the *.shortcut extension: convert, then sign in place
+  xcrun plutil -convert binary1 "$name.plist" -o "$name.shortcut"
+  shortcuts sign --mode=people-who-know-me \
+    -i "$name.shortcut" -o "$name.signed.shortcut"
+done
 ```
 
 Share each signed file via iCloud Drive (or AirDrop it to the iPhone

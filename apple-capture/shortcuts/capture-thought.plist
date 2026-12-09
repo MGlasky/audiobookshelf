@@ -19,13 +19,18 @@
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>0C3A0040-D787-48D3-9BC5-D9CACE748079</string>
+				<string>8340171A-152A-4C59-9AB9-82D79F5ECA3B</string>
 				<key>CustomOutputName</key>
 				<string>Capture URL</string>
 				<key>WFTextActionText</key>
 				<dict>
 					<key>Value</key>
-					<string>http://100.124.100.55:9001/capture</string>
+					<dict>
+						<key>attachmentsByRange</key>
+						<dict/>
+						<key>string</key>
+						<string>http://100.124.100.55:9001/capture</string>
+					</dict>
 					<key>WFSerializationType</key>
 					<string>WFTextTokenString</string>
 				</dict>
@@ -37,13 +42,18 @@
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>AE758942-EE4F-4D66-84F6-8FD527E4627B</string>
+				<string>C439EC6E-AA62-4919-8CF3-2128D6CAD60D</string>
 				<key>CustomOutputName</key>
 				<string>Capture Token</string>
 				<key>WFTextActionText</key>
 				<dict>
 					<key>Value</key>
-					<string>PASTE_YOUR_CAPTURE_TOKEN_HERE</string>
+					<dict>
+						<key>attachmentsByRange</key>
+						<dict/>
+						<key>string</key>
+						<string>PASTE_YOUR_CAPTURE_TOKEN_HERE</string>
+					</dict>
 					<key>WFSerializationType</key>
 					<string>WFTextTokenString</string>
 				</dict>
@@ -57,7 +67,7 @@
 				<key>WFDateActionMode</key>
 				<string>Current Date</string>
 				<key>UUID</key>
-				<string>B457F957-4C3B-435E-BDCF-BB2F7D37C458</string>
+				<string>9D895554-32F1-4CF3-BA18-8942379359A9</string>
 				<key>CustomOutputName</key>
 				<string>Now</string>
 			</dict>
@@ -76,7 +86,7 @@
 					<key>Value</key>
 					<dict>
 						<key>OutputUUID</key>
-						<string>B457F957-4C3B-435E-BDCF-BB2F7D37C458</string>
+						<string>9D895554-32F1-4CF3-BA18-8942379359A9</string>
 						<key>OutputName</key>
 						<string>Now</string>
 						<key>Type</key>
@@ -86,7 +96,7 @@
 					<string>WFTextTokenAttachment</string>
 				</dict>
 				<key>UUID</key>
-				<string>BAABFEFB-FCF2-45D6-8864-E54EEBFF2EFD</string>
+				<string>61245CFD-3F78-48F9-91F7-16D3C7D015E2</string>
 				<key>CustomOutputName</key>
 				<string>Captured At</string>
 			</dict>
@@ -105,7 +115,7 @@
 					<key>Value</key>
 					<dict>
 						<key>OutputUUID</key>
-						<string>B457F957-4C3B-435E-BDCF-BB2F7D37C458</string>
+						<string>9D895554-32F1-4CF3-BA18-8942379359A9</string>
 						<key>OutputName</key>
 						<string>Now</string>
 						<key>Type</key>
@@ -115,7 +125,7 @@
 					<string>WFTextTokenAttachment</string>
 				</dict>
 				<key>UUID</key>
-				<string>C4025C96-9B48-4A36-88C6-E235A76CFF93</string>
+				<string>C82D544A-9AF2-49FC-BAB2-EBB750AECB7D</string>
 				<key>CustomOutputName</key>
 				<string>Stamp</string>
 			</dict>
@@ -130,7 +140,7 @@
 				<key>WFRandomNumberMaximum</key>
 				<integer>99999</integer>
 				<key>UUID</key>
-				<string>82C0D6C1-FEA6-49F4-AD39-BD1717712A85</string>
+				<string>33892143-660F-4496-992E-5F18EED20DA7</string>
 				<key>CustomOutputName</key>
 				<string>Random</string>
 			</dict>
@@ -141,7 +151,7 @@
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>662FF6B6-DF43-4044-AD1C-02905A96E6C6</string>
+				<string>AAA52533-B90D-4350-9BCC-6E2C2776E0C7</string>
 				<key>CustomOutputName</key>
 				<string>Idempotency Key</string>
 				<key>WFTextActionText</key>
@@ -153,7 +163,7 @@
 							<key>{0, 1}</key>
 							<dict>
 								<key>OutputUUID</key>
-								<string>C4025C96-9B48-4A36-88C6-E235A76CFF93</string>
+								<string>C82D544A-9AF2-49FC-BAB2-EBB750AECB7D</string>
 								<key>OutputName</key>
 								<string>Stamp</string>
 								<key>Type</key>
@@ -162,7 +172,7 @@
 							<key>{2, 1}</key>
 							<dict>
 								<key>OutputUUID</key>
-								<string>82C0D6C1-FEA6-49F4-AD39-BD1717712A85</string>
+								<string>33892143-660F-4496-992E-5F18EED20DA7</string>
 								<key>OutputName</key>
 								<string>Random</string>
 								<key>Type</key>
@@ -183,7 +193,7 @@
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>340F9141-DBBC-4823-90FA-F8CE9CC6EB67</string>
+				<string>F880DFEF-98FF-4034-B4FC-5FF26B8A384D</string>
 				<key>CustomOutputName</key>
 				<string>Dictated Text</string>
 			</dict>
@@ -194,7 +204,7 @@
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>391FF226-D707-45D1-979F-BE0F0EC86432</string>
+				<string>FEE11F80-6299-40E7-BF34-F4575D0708B4</string>
 				<key>CustomOutputName</key>
 				<string>Response</string>
 				<key>WFURL</key>
@@ -206,7 +216,7 @@
 							<key>{0, 1}</key>
 							<dict>
 								<key>OutputUUID</key>
-								<string>0C3A0040-D787-48D3-9BC5-D9CACE748079</string>
+								<string>8340171A-152A-4C59-9AB9-82D79F5ECA3B</string>
 								<key>OutputName</key>
 								<string>Capture URL</string>
 								<key>Type</key>
@@ -233,7 +243,12 @@
 								<key>WFKey</key>
 								<dict>
 									<key>Value</key>
-									<string>Authorization</string>
+									<dict>
+										<key>attachmentsByRange</key>
+										<dict/>
+										<key>string</key>
+										<string>Authorization</string>
+									</dict>
 									<key>WFSerializationType</key>
 									<string>WFTextTokenString</string>
 								</dict>
@@ -246,7 +261,7 @@
 											<key>{7, 1}</key>
 											<dict>
 												<key>OutputUUID</key>
-												<string>AE758942-EE4F-4D66-84F6-8FD527E4627B</string>
+												<string>C439EC6E-AA62-4919-8CF3-2128D6CAD60D</string>
 												<key>OutputName</key>
 												<string>Capture Token</string>
 												<key>Type</key>
@@ -266,14 +281,24 @@
 								<key>WFKey</key>
 								<dict>
 									<key>Value</key>
-									<string>Content-Type</string>
+									<dict>
+										<key>attachmentsByRange</key>
+										<dict/>
+										<key>string</key>
+										<string>Content-Type</string>
+									</dict>
 									<key>WFSerializationType</key>
 									<string>WFTextTokenString</string>
 								</dict>
 								<key>WFValue</key>
 								<dict>
 									<key>Value</key>
-									<string>application/json</string>
+									<dict>
+										<key>attachmentsByRange</key>
+										<dict/>
+										<key>string</key>
+										<string>application/json</string>
+									</dict>
 									<key>WFSerializationType</key>
 									<string>WFTextTokenString</string>
 								</dict>
@@ -297,14 +322,24 @@
 								<key>WFKey</key>
 								<dict>
 									<key>Value</key>
-									<string>source</string>
+									<dict>
+										<key>attachmentsByRange</key>
+										<dict/>
+										<key>string</key>
+										<string>source</string>
+									</dict>
 									<key>WFSerializationType</key>
 									<string>WFTextTokenString</string>
 								</dict>
 								<key>WFValue</key>
 								<dict>
 									<key>Value</key>
-									<string>siri</string>
+									<dict>
+										<key>attachmentsByRange</key>
+										<dict/>
+										<key>string</key>
+										<string>siri</string>
+									</dict>
 									<key>WFSerializationType</key>
 									<string>WFTextTokenString</string>
 								</dict>
@@ -315,14 +350,24 @@
 								<key>WFKey</key>
 								<dict>
 									<key>Value</key>
-									<string>type</string>
+									<dict>
+										<key>attachmentsByRange</key>
+										<dict/>
+										<key>string</key>
+										<string>type</string>
+									</dict>
 									<key>WFSerializationType</key>
 									<string>WFTextTokenString</string>
 								</dict>
 								<key>WFValue</key>
 								<dict>
 									<key>Value</key>
-									<string>thought</string>
+									<dict>
+										<key>attachmentsByRange</key>
+										<dict/>
+										<key>string</key>
+										<string>thought</string>
+									</dict>
 									<key>WFSerializationType</key>
 									<string>WFTextTokenString</string>
 								</dict>
@@ -333,7 +378,12 @@
 								<key>WFKey</key>
 								<dict>
 									<key>Value</key>
-									<string>created_at</string>
+									<dict>
+										<key>attachmentsByRange</key>
+										<dict/>
+										<key>string</key>
+										<string>created_at</string>
+									</dict>
 									<key>WFSerializationType</key>
 									<string>WFTextTokenString</string>
 								</dict>
@@ -346,7 +396,7 @@
 											<key>{0, 1}</key>
 											<dict>
 												<key>OutputUUID</key>
-												<string>BAABFEFB-FCF2-45D6-8864-E54EEBFF2EFD</string>
+												<string>61245CFD-3F78-48F9-91F7-16D3C7D015E2</string>
 												<key>OutputName</key>
 												<string>Captured At</string>
 												<key>Type</key>
@@ -366,7 +416,12 @@
 								<key>WFKey</key>
 								<dict>
 									<key>Value</key>
-									<string>text</string>
+									<dict>
+										<key>attachmentsByRange</key>
+										<dict/>
+										<key>string</key>
+										<string>text</string>
+									</dict>
 									<key>WFSerializationType</key>
 									<string>WFTextTokenString</string>
 								</dict>
@@ -379,7 +434,7 @@
 											<key>{0, 1}</key>
 											<dict>
 												<key>OutputUUID</key>
-												<string>340F9141-DBBC-4823-90FA-F8CE9CC6EB67</string>
+												<string>F880DFEF-98FF-4034-B4FC-5FF26B8A384D</string>
 												<key>OutputName</key>
 												<string>Dictated Text</string>
 												<key>Type</key>
@@ -399,7 +454,12 @@
 								<key>WFKey</key>
 								<dict>
 									<key>Value</key>
-									<string>idempotency_key</string>
+									<dict>
+										<key>attachmentsByRange</key>
+										<dict/>
+										<key>string</key>
+										<string>idempotency_key</string>
+									</dict>
 									<key>WFSerializationType</key>
 									<string>WFTextTokenString</string>
 								</dict>
@@ -412,7 +472,7 @@
 											<key>{0, 1}</key>
 											<dict>
 												<key>OutputUUID</key>
-												<string>662FF6B6-DF43-4044-AD1C-02905A96E6C6</string>
+												<string>AAA52533-B90D-4350-9BCC-6E2C2776E0C7</string>
 												<key>OutputName</key>
 												<string>Idempotency Key</string>
 												<key>Type</key>
@@ -443,7 +503,7 @@
 					<key>Value</key>
 					<dict>
 						<key>OutputUUID</key>
-						<string>391FF226-D707-45D1-979F-BE0F0EC86432</string>
+						<string>FEE11F80-6299-40E7-BF34-F4575D0708B4</string>
 						<key>OutputName</key>
 						<string>Response</string>
 						<key>Type</key>
@@ -455,14 +515,19 @@
 				<key>WFDictionaryKey</key>
 				<dict>
 					<key>Value</key>
-					<string>status</string>
+					<dict>
+						<key>attachmentsByRange</key>
+						<dict/>
+						<key>string</key>
+						<string>status</string>
+					</dict>
 					<key>WFSerializationType</key>
 					<string>WFTextTokenString</string>
 				</dict>
 				<key>WFGetDictionaryValueType</key>
 				<string>Value</string>
 				<key>UUID</key>
-				<string>9F5F6BA2-D075-41F1-9EA6-16391D2263B4</string>
+				<string>ABE893DA-1067-4626-A4DD-D63BBE20E5B9</string>
 				<key>CustomOutputName</key>
 				<string>status</string>
 			</dict>
@@ -475,7 +540,12 @@
 				<key>WFNotificationActionTitle</key>
 				<dict>
 					<key>Value</key>
-					<string>Brain</string>
+					<dict>
+						<key>attachmentsByRange</key>
+						<dict/>
+						<key>string</key>
+						<string>Brain</string>
+					</dict>
 					<key>WFSerializationType</key>
 					<string>WFTextTokenString</string>
 				</dict>
@@ -488,7 +558,7 @@
 							<key>{18, 1}</key>
 							<dict>
 								<key>OutputUUID</key>
-								<string>9F5F6BA2-D075-41F1-9EA6-16391D2263B4</string>
+								<string>ABE893DA-1067-4626-A4DD-D63BBE20E5B9</string>
 								<key>OutputName</key>
 								<string>status</string>
 								<key>Type</key>
